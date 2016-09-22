@@ -1,8 +1,10 @@
 ## Encrypted.cash wiki for design and implementation.
 
-This repository is a fork of Bitcoin Core which contains protocol changes to support the Encrypted.Cash protocol. This implements the Encrypted.Cash cryptocurrency, which maintains a separate ledger from the Bitcoin network.
+This repository is a fork of Bitcoin Core which contains protocol changes to support the Encrypted.cash protocol.
 
-A good place to start is the Beta Guide or our FAQ.
+This implements the Encrypted.cash cryptocurrency, which maintains a separate ledger from the Bitcoin network.
+
+A good place to start is the beta Guide or our FAQ.
 
 Understanding the Design
 
